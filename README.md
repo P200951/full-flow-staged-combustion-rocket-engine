@@ -96,8 +96,6 @@ For most studies, change values in `raptor_data.py` first. The comments distingu
 
 After changing geometry or map definitions, regenerate the affected maps before solving.
 
-## Codebases:
 
-- FullFlow: [github.com/saakethramoju/FullFlow](https://github.com/saakethramoju/FullFlow)
-- ThermoProp: [github.com/saakethramoju/ThermoProp](https://github.com/saakethramoju/ThermoProp)
-- FullPlot: [https://github.com/saakethramoju/FullPlot](https://github.com/saakethramoju/FullPlot)
+
+
